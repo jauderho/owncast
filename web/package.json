@@ -87,7 +87,7 @@
 		"@storybook/addon-viewport": "^8.3.6",
 		"@storybook/cli": "^8.3.6",
 		"@storybook/mdx2-csf": "1.1.0",
-		"@storybook/nextjs": "^8.3.6",
+		"@storybook/nextjs": "^11.0.3",
 		"@storybook/preset-scss": "^1.0.3",
 		"@storybook/react": "^8.3.6",
 		"@storybook/test": "^8.3.6",
